@@ -1,0 +1,22 @@
+Orbit
+© 2026 Tamuso. Все права защищены.
+
+Устанавливать готовую программу и пользоваться ею можно бесплатно.
+Без письменного разрешения автора нельзя копировать, переделывать, распространять
+и продавать программу, её исходный код, дизайн, картинки и сайт.
+Программа даётся "как есть", без гарантий.
+
+Открытые компоненты внутри (Tauri и другие библиотеки, шрифты Onest и Unbounded)
+принадлежат их авторам и остаются под своими лицензиями.
+
+Связь: Telegram @Tamuso_0
+
+---
+
+Orbit
+Copyright 2026 Tamuso. All rights reserved.
+
+You may install and use the released app for free. Copying, modifying, distributing
+or selling the app, its source code, design, pictures or website requires written
+permission from the author. The app is provided "as is", without warranty.
+Open-source components inside belong to their authors and keep their own licences.
