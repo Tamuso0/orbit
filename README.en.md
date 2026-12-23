@@ -35,6 +35,14 @@
 
 Orbit shows you the list of files before sorting, and you can undo everything afterwards.
 
+![Your files in orbit](pics/app-en.webp)
+
+![Drives and USB sticks](pics/disks-en.webp)
+
+![Island and winter looks](pics/look-en.webp)
+
+![New backgrounds](pics/backgrounds-en.webp)
+
 ## Install
 
 1. **[Download Orbit-Setup.exe](https://github.com/Tamuso0/orbit/releases/latest/download/Orbit-Setup.exe)**, about 10 MB.

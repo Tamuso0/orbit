@@ -35,11 +35,15 @@
 
 Перед сортировкой Orbit показывает список файлов, а потом всё можно отменить.
 
-![Диски и флешки](pics/disks.webp)
+![Твои файлы на орбите](pics/app-ru.webp)
+
+![Диски и флешки](pics/disks-ru.webp)
+
+![Островок и зимний вид](pics/look-ru.webp)
 
 ![Стили папок](pics/styles.webp)
 
-![Новые фоны](pics/backgrounds.webp)
+![Новые фоны](pics/backgrounds-ru.webp)
 
 ## Установка
 
