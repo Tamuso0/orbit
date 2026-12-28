@@ -36,7 +36,7 @@ Games, apps, documents and photos gather into neat folders.
 
 <a href="https://tamuso0.github.io/orbit/en/android/"><img src="pics/phone-en.webp" alt="Orbit for Android: app folders, storage, sorting and themes"></a>
 
-App folders right on the screen, tidy downloads and screenshots, duplicate photo search. Everything starts switched off: turn on only what you need. [Learn more](https://tamuso0.github.io/orbit/en/android/)
+App folders right on the screen, a bottom row for every page, tidy downloads and screenshots, duplicate photo search. Everything starts switched off: turn on only what you need. [Learn more](https://tamuso0.github.io/orbit/en/android/)
 
 ## Also does
 

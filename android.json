@@ -1,10 +1,10 @@
 {
- "version": "0.2.0",
- "code": 2,
+ "version": "0.3.0",
+ "code": 3,
  "url": "https://tamuso0.github.io/orbit/android/Orbit-Android.apk",
- "size": 526757,
- "sha256": "b6518406163dc4c9f70c27eb14ac6b4a77a54c4d81789a099552c76acc99cf85",
- "ru": "ИИ учится на твоих папках, цвета под обои и восемь тем",
- "en": "AI learns from your folders, wallpaper colours and eight themes",
+ "size": 530853,
+ "sha256": "c6eff4c31287a2105ad9eba4dd8fc8d47234c37ffea2170df3c96f8e644c879a",
+ "ru": "Свой нижний ряд на каждом экране и экраны с приложениями",
+ "en": "A bottom row for every screen and app screens",
  "min": 26
 }
