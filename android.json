@@ -1,10 +1,10 @@
 {
- "version": "0.3.0",
- "code": 3,
+ "version": "0.3.1",
+ "code": 4,
  "url": "https://tamuso0.github.io/orbit/android/Orbit-Android.apk",
  "size": 530853,
- "sha256": "c6eff4c31287a2105ad9eba4dd8fc8d47234c37ffea2170df3c96f8e644c879a",
- "ru": "Свой нижний ряд на каждом экране и экраны с приложениями",
- "en": "A bottom row for every screen and app screens",
+ "sha256": "fa5b78e675f0358336de47c5fd220c37156e0e7480a579fcbb2937cd6f8c5118",
+ "ru": "Свой нижний ряд, новые экраны и обновлённые условия",
+ "en": "A bottom row for every screen, app screens and updated terms",
  "min": 26
 }
