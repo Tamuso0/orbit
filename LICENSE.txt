@@ -1,22 +1,32 @@
-Orbit
+Orbit для Windows и Android
 © 2026 Tamuso. Все права защищены.
 
 Устанавливать готовую программу и пользоваться ею можно бесплатно.
 Без письменного разрешения автора нельзя копировать, переделывать, распространять
 и продавать программу, её исходный код, дизайн, картинки и сайт.
+Делиться ссылкой на сайт и показывать Orbit в видео и статьях можно.
+ИИ внутри может ошибаться, поэтому проверяй список файлов перед сортировкой.
 Программа даётся "как есть", без гарантий.
 
 Открытые компоненты внутри (Tauri и другие библиотеки, шрифты Onest и Unbounded)
 принадлежат их авторам и остаются под своими лицензиями.
 
+Полные условия: https://tamuso0.github.io/orbit/#terms
+Конфиденциальность: https://tamuso0.github.io/orbit/#privacy
 Связь: Telegram @Tamuso_0
 
 ---
 
-Orbit
+Orbit for Windows and Android
 Copyright 2026 Tamuso. All rights reserved.
 
 You may install and use the released app for free. Copying, modifying, distributing
 or selling the app, its source code, design, pictures or website requires written
-permission from the author. The app is provided "as is", without warranty.
+permission from the author. You may share a link to the website and show Orbit in
+videos and articles. The AI inside can be wrong, so check the list of files before
+sorting. The app is provided "as is", without warranty.
 Open-source components inside belong to their authors and keep their own licences.
+
+Full terms: https://tamuso0.github.io/orbit/en/#terms
+Privacy: https://tamuso0.github.io/orbit/en/#privacy
+Contact: Telegram @Tamuso_0
