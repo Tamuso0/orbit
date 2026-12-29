@@ -1,10 +1,10 @@
 {
  "version": "0.9.1",
- "code": 7,
+ "code": 8,
  "url": "https://tamuso0.github.io/orbit/android/Orbit-Android.apk",
- "size": 547237,
- "sha256": "52a41ac824de4e728b206e67d0b4ae3814c5e84cb3fc9980dd2a22c062ccfd3a",
- "ru": "Приложения из выключенных папок сами переходят в другие, экран занимает всю высоту",
- "en": "Apps from folders you turn off move to other folders, and the screen uses its full height",
+ "size": 551333,
+ "sha256": "229ab80ec4e4a54e976c9696b7a86ed67ecc43aa792f617af14dcc2db7a2da8f",
+ "ru": "Приложения сами раскладываются по папкам, экран занимает всю высоту",
+ "en": "Apps sort themselves into folders, and the screen uses its full height",
  "min": 26
 }
