@@ -1,10 +1,10 @@
 {
  "version": "0.9.1",
- "code": 6,
+ "code": 7,
  "url": "https://tamuso0.github.io/orbit/android/Orbit-Android.apk",
  "size": 547237,
- "sha256": "572e307d5e53e54c176f1a0c41f57c7157d1267423f25cbd6f76102bd86aa775",
- "ru": "Всё можно двигать, виджеты телефона, строка Google, свои отступы и меньше разрешений",
- "en": "Move anything, phone widgets, a Google bar, your own spacing and fewer permissions",
+ "sha256": "52a41ac824de4e728b206e67d0b4ae3814c5e84cb3fc9980dd2a22c062ccfd3a",
+ "ru": "Приложения из выключенных папок сами переходят в другие, экран занимает всю высоту",
+ "en": "Apps from folders you turn off move to other folders, and the screen uses its full height",
  "min": 26
 }
