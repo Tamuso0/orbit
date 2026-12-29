@@ -1,10 +1,10 @@
 {
  "version": "0.9.1",
- "code": 9,
+ "code": 10,
  "url": "https://tamuso0.github.io/orbit/android/Orbit-Android.apk",
  "size": 555429,
- "sha256": "bb078de6443acc01ab48570039af4164562f9d6777c6ab6f1b9749bae6527a74",
- "ru": "Orbit узнаёт больше приложений и показывает, куда положил каждое",
- "en": "Orbit recognises more apps and shows where each one went",
+ "sha256": "d9c5a3beedc19869b17711edb93cb5be6c0eb18f14f6c3d6ece3476d22829958",
+ "ru": "Приложения раскладываются только по включённым папкам и по их названиям",
+ "en": "Apps are sorted only into folders that are on, using folder names too",
  "min": 26
 }
