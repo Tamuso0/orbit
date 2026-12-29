@@ -1,10 +1,10 @@
 {
- "version": "0.3.1",
- "code": 4,
+ "version": "0.9.1",
+ "code": 6,
  "url": "https://tamuso0.github.io/orbit/android/Orbit-Android.apk",
- "size": 530853,
- "sha256": "fa5b78e675f0358336de47c5fd220c37156e0e7480a579fcbb2937cd6f8c5118",
- "ru": "Свой нижний ряд, новые экраны и обновлённые условия",
- "en": "A bottom row for every screen, app screens and updated terms",
+ "size": 547237,
+ "sha256": "572e307d5e53e54c176f1a0c41f57c7157d1267423f25cbd6f76102bd86aa775",
+ "ru": "Всё можно двигать, виджеты телефона, строка Google, свои отступы и меньше разрешений",
+ "en": "Move anything, phone widgets, a Google bar, your own spacing and fewer permissions",
  "min": 26
 }
