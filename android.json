@@ -1,10 +1,10 @@
 {
- "version": "0.9.1",
- "code": 11,
+ "version": "0.9.2",
+ "code": 12,
  "url": "https://tamuso0.github.io/orbit/android/Orbit-Android.apk",
- "size": 555429,
- "sha256": "18869530c5450efacffa33f1eded3372065d9daed4f432a63cec43769a3c948e",
- "ru": "Папки по названию: в «Игры» только игры, остальное в «Приложения»",
- "en": "Folders by name: only games go to Games, the rest to Apps",
+ "size": 563621,
+ "sha256": "2f9eccca07ef813dbed1b693e0218f053bbdde57018f26cd91476cfdd049c124",
+ "ru": "Экран открывается сразу и не выгружается. Удобнее список приложений и поиск",
+ "en": "The screen opens at once and stays in memory. Easier app list and search",
  "min": 26
 }
