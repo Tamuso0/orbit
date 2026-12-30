@@ -1,10 +1,10 @@
 {
- "version": "0.9.2",
- "code": 12,
+ "version": "0.9.3",
+ "code": 13,
  "url": "https://tamuso0.github.io/orbit/android/Orbit-Android.apk",
- "size": 563621,
- "sha256": "2f9eccca07ef813dbed1b693e0218f053bbdde57018f26cd91476cfdd049c124",
- "ru": "Экран открывается сразу и не выгружается. Удобнее список приложений и поиск",
- "en": "The screen opens at once and stays in memory. Easier app list and search",
+ "size": 1456785,
+ "sha256": "7f44d9904cbaab993123334c0693c9b77929156f0262f23cb104869d8c3043e5",
+ "ru": "Ещё 16 обоев: море, лес, закат, город, космос. Можно в цвете",
+ "en": "16 more wallpapers: sea, forest, sunset, city, space. In colour if you like",
  "min": 26
 }
