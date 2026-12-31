@@ -55,3 +55,4 @@ footer{border-top:1px solid var(--line);padding-block:44px 48px}.fg{display:flex
 .rise{opacity:0;transform:translateY(30px);transition:opacity .8s,transform .9s var(--e)}.rise.on{opacity:1;transform:none}
 @media(max-width:480px){.hh .btn,.st+.btn{width:100%}.go{font-size:16px;padding-inline:20px}}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}.rise{opacity:1;transform:none}html{scroll-behavior:auto}}
+.got{margin:14px 0 0;color:var(--dim,#a9b0b6);font-size:16px}.got b{font-size:22px;color:#fff;font-variant-numeric:tabular-nums}.got[hidden]{display:none}
